@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>和歌山の「語りべ」を、増やしたい。｜わかやまものづくり文化祭2026 応援プロジェクト（確認用ドラフト）</title>
+<meta property="og:title" content="和歌山の「語りべ」を、増やしたい。｜わかやまものづくり文化祭2026">
+<meta property="og:description" content="ものづくりの魅力を語り継ぐ仲間を、高校生・大学生1,000人と。— 応援プロジェクト（社内確認用ドラフト）">
+<meta name="theme-color" content="#ED6E4E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --primary:#ED6E4E;        /* テラコッタオレンジ（媒体共通） */
+    --primary-d:#d4583a;
+    --green:#19AE5E;          /* クラフトグリーン */
+    --on-color:#FFFFFF;
+    --canvas:#FFFFFF;
+    --surface:#F7F3EC;        /* 生成り */
+    --surface2:#F2F0EE;
+    --ink:#1C1C1C;
+    --body:#3B3B3B;
+    --gray700:#4A4A4A;
+    --mute:#9a8f80;
+    --g300:#D9D9D9;
+    --g200:#E8E6E2;
+    --line:#e3d9c6;
+    --serif:"Noto Serif JP", serif;
+    --sans:"Noto Sans JP", system-ui, -apple-system, "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:var(--sans);color:var(--body);background:var(--canvas);line-height:1.9;font-size:16px;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px;}
+  section{padding:62px 0;}
+  h2{font-size:27px;font-weight:700;color:var(--ink);line-height:1.45;}
+  h3{font-size:19px;font-weight:700;color:var(--ink);margin-bottom:6px;line-height:1.5;}
+  p{margin-bottom:16px;}
+  strong{color:var(--ink);font-weight:700;}
+  .em{color:var(--primary);font-weight:700;}
+  .mark{background:linear-gradient(transparent 64%, rgba(237,110,78,.22) 64%);font-weight:700;}
+
+  /* タイトル直下 3px ライン = 媒体共通の「顔」 */
+  .ttl{margin-bottom:24px;}
+  .ttl::after{content:"";display:block;width:46px;height:3px;background:var(--primary);margin-top:14px;}
+  .ttl.center{text-align:center;}
+  .ttl.center::after{margin-left:auto;margin-right:auto;}
+  .kicker{font-size:12.5px;font-weight:700;letter-spacing:.14em;color:var(--primary);margin-bottom:13px;}
+  .diamond{display:inline-block;width:9px;height:9px;background:var(--primary);transform:rotate(45deg);margin-right:9px;vertical-align:middle;}
+
+  /* draft bar */
+  .draft{background:var(--ink);color:#fff;text-align:center;font-size:12.5px;letter-spacing:.03em;padding:9px 14px;line-height:1.6;}
+  .draft b{color:var(--primary);}
+
+  /* HERO */
+  .hero{background:var(--surface);padding:54px 0 46px;border-bottom:1px solid var(--line);}
+  .hero .kicker{text-align:center;}
+  .hero h1{font-family:var(--serif);font-size:42px;line-height:1.4;font-weight:700;color:var(--ink);text-align:center;letter-spacing:.01em;}
+  .hero h1 .u{background:linear-gradient(transparent 62%, rgba(237,110,78,.25) 62%);}
+  .hero .lead{text-align:center;font-size:17px;color:var(--gray700);max-width:560px;margin:20px auto 0;font-weight:500;}
+  .facts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:26px auto 0;max-width:640px;}
+  .facts span{background:var(--canvas);border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:13px;color:var(--gray700);}
+  .facts b{color:var(--ink);}
+  .goal{max-width:560px;margin:28px auto 0;border:1px solid var(--line);border-radius:8px;padding:22px 24px;background:var(--canvas);text-align:center;}
+  .goal .lbl{font-size:12.5px;color:var(--mute);font-weight:700;letter-spacing:.08em;}
+  .goal .num{font-size:30px;font-weight:700;color:var(--primary);line-height:1.2;margin-top:4px;}
+  .goal .num small{font-size:14px;color:var(--body);font-weight:700;}
+  .bar{height:9px;background:var(--surface2);border-radius:6px;margin:16px 0 6px;overflow:hidden;}
+  .bar>i{display:block;height:100%;width:8%;background:var(--primary);}
+  .bar-note{font-size:12px;color:var(--mute);}
+  .cta{display:inline-block;background:var(--primary);color:var(--on-color);font-weight:700;text-decoration:none;padding:14px 40px;border-radius:8px;font-size:16px;margin-top:14px;box-shadow:0 4px 14px rgba(237,110,78,.28);}
+  .cta:hover{background:var(--primary-d);}
+
+  /* pull quote */
+  .pull{font-family:var(--serif);font-size:25px;color:var(--ink);line-height:1.7;font-weight:700;text-align:center;}
+  .pullwrap{background:var(--ink);color:#fff;padding:54px 0;}
+  .pullwrap .pull{color:#fff;}
+  .pullwrap .pull .em{color:var(--primary);}
+
+  /* band */
+  .band{background:var(--green);color:var(--on-color);text-align:center;}
+  .band .kicker{color:#fff;}
+  .band h2{color:#fff;}
+  .band .ttl::after{background:#fff;}
+  .band p{color:rgba(255,255,255,.95);}
+  .band .big{font-family:var(--serif);font-size:30px;line-height:1.5;font-weight:700;margin-bottom:16px;}
+
+  /* big number */
+  .bignum{background:var(--primary);color:#fff;text-align:center;}
+  .bignum .n{font-family:var(--serif);font-size:88px;line-height:1;font-weight:700;letter-spacing:.02em;}
+  .bignum .n small{font-size:26px;font-weight:700;margin-left:4px;}
+  .bignum .cap{font-size:17px;font-weight:700;margin-top:10px;}
+  .bignum .sub{font-size:14.5px;color:rgba(255,255,255,.9);max-width:520px;margin:14px auto 0;}
+
+  /* aim cards */
+  .aims{display:grid;gap:14px;margin-top:6px;}
+  .aim{border:1px solid var(--line);border-radius:8px;padding:20px 22px;background:var(--canvas);}
+  .aim .tag{display:inline-block;font-size:11.5px;font-weight:700;color:var(--primary);border:1px solid var(--primary);border-radius:4px;padding:2px 9px;margin-bottom:9px;}
+
+  /* list */
+  .prog{list-style:none;}
+  .prog li{padding:13px 0;border-bottom:1px solid var(--g200);display:flex;gap:11px;align-items:flex-start;}
+  .prog li:last-child{border-bottom:none;}
+  .prog .d{flex:0 0 auto;margin-top:9px;}
+  .prog .t{font-weight:700;color:var(--ink);}
+
+  /* ladder */
+  .ladder{display:grid;gap:13px;margin-top:6px;}
+  .step{border:1px solid var(--line);border-left:4px solid var(--primary);border-radius:8px;padding:16px 20px;background:var(--canvas);}
+  .step.now{background:var(--surface);}
+  .step .amt{font-size:15px;font-weight:700;color:var(--primary);margin-bottom:4px;}
+  .step.g2{border-left-color:var(--g300);}
+  .step.g3{border-left-color:var(--g300);}
+  .step.g2 .amt,.step.g3 .amt{color:var(--gray700);}
+
+  /* returns */
+  .ret{border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:6px;}
+  .ret-h{background:var(--surface);font-size:12.5px;font-weight:700;letter-spacing:.06em;color:var(--gray700);padding:11px 22px;border-bottom:1px solid var(--line);}
+  .ret .row{display:flex;gap:16px;padding:18px 22px;border-bottom:1px solid var(--g200);align-items:flex-start;}
+  .ret .row:last-child{border-bottom:none;}
+  .ret .price{flex:0 0 104px;font-size:18px;font-weight:700;color:var(--ink);}
+  .ret .price small{display:block;font-size:11px;color:var(--mute);font-weight:500;margin-top:2px;}
+  .ret .b h4{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:3px;}
+  .ret .b p{font-size:13.5px;color:var(--gray700);margin:0;}
+  .badge{display:inline-block;font-size:11px;font-weight:700;border-radius:4px;padding:1px 8px;margin-left:8px;background:rgba(237,110,78,.12);color:var(--primary);vertical-align:middle;}
+  .corp .ret-h{color:#127a43;}
+
+  /* closing */
+  .closing{background:var(--surface);text-align:center;}
+  .closing .lead{font-size:16.5px;color:var(--body);max-width:600px;margin:0 auto 8px;}
+
+  footer{background:var(--ink);color:#cfcfcf;text-align:center;padding:38px 22px;font-size:13px;line-height:1.9;}
+  footer .em{color:var(--primary);}
+  .note{font-size:12.5px;color:var(--mute);margin-top:12px;}
+
+  @media(max-width:560px){
+    .hero h1{font-size:30px;}
+    h2{font-size:22px;}
+    .pull{font-size:20px;}
+    .band .big{font-size:23px;}
+    .bignum .n{font-size:64px;}
+    .ret .row{flex-direction:column;gap:5px;}
+    .ret .price{flex-basis:auto;}
+    section{padding:46px 0;}
+  }
+</style>
+</head>
+<body>
+
+<div class="draft">🔒 <b>社内確認用ドラフト（公開前）</b>｜2026-05-29 作戦会議ベース｜本番ページではありません（写真・目標金額・公開日は調整中）｜文言へのご意見は <b>Notionのコメント</b>でお願いします</div>
+
+<!-- ===== HERO ===== -->
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">わかやまものづくり文化祭2026 ── 応援プロジェクト</div>
+    <h1>和歌山の「語りべ」を、<br><span class="u">増やしたい。</span></h1>
+    <p class="lead">ものづくりの魅力を語り継ぐ仲間を、<br>高校生・大学生 <strong>1,000人</strong>と。</p>
+    <div class="facts">
+      <span>会期：<b>2026.10.17(土)・18(日)</b></span>
+      <span>会場：<b>和歌山城ホール</b></span>
+      <span>主催：<b>和歌山オープンファクトリー推進委員会</b></span>
+    </div>
+    <div class="goal">
+      <div class="lbl">第一目標</div>
+      <div class="num">調整中</div>
+      <div class="bar"><i></i></div>
+      <div class="bar-note">CAMPFIRE / All-in方式・集まったご支援を活用して実施します</div>
+      <a href="#ret" class="cta">この挑戦を応援する</a>
+    </div>
+  </div>
+</header>
+
+<!-- ===== 1. 導入 ===== -->
+<section>
+  <div class="wrap">
+    <div class="kicker"><span class="diamond"></span>はじめに</div>
+    <h2 class="ttl">「いいものをつくる」だけでは、<br>届かない時代に。</h2>
+    <p>はじめまして。和歌山オープンファクトリー推進委員会です。</p>
+    <p>漆器、家具、繊維、食品、木工、金属加工——。和歌山には、全国に誇れるものづくりがあります。何十年もかけて磨かれた技と知恵が、今もこの土地の工場や工房で静かに受け継がれています。</p>
+    <p>けれど、その多くは知られないままです。人口は減り、若者は県外へ出ていき、後継者は足りない。<strong>どれだけ素晴らしい技術でも、知られなければ選ばれません。</strong>選ばれなければ、売上も雇用も生まれず、地域の産業は少しずつ細っていきます。</p>
+    <p>だから私たちは、和歌山のものづくりを「もっと多くの人に知ってもらう」ための場をつくってきました。それが「わかやまものづくり文化祭」です。</p>
+  </div>
+</section>
+
+<!-- ===== 2. 文化祭とは ===== -->
+<section style="background:var(--surface);">
+  <div class="wrap">
+    <div class="kicker"><span class="diamond"></span>わかやまものづくり文化祭とは</div>
+    <h2 class="ttl">「つくる人」と「つかう人」が、<br>出会う2日間。</h2>
+    <p>県内のものづくり企業・職人・事業者が一堂に集まるイベントです。商品を売るだけの場ではありません。ここでしか聞けない、つくり手の想い。受け継がれてきた手の技。地域に根を張る産業の歴史。普段は工場の中に隠れているそれらを、<strong>見て、触れて、語り合える場所</strong>にしたい。</p>
+    <ul class="prog">
+      <li><span class="diamond d"></span><div><span class="t">2022年の初開催から、これまで4回。</span>回を重ねるたびに、和歌山のものづくりの輪が広がってきました。</div></li>
+      <li><span class="diamond d"></span><div><span class="t">生まれてきた成果。</span>新しい販路、ブランドの認知、メディア掲載、SNSでの広がり、企業どうしの新しいつながり。</div></li>
+    </ul>
+    <p style="margin-top:18px;">そして4回続けてきたからこそ、私たちは大切なことに気づきました。</p>
+  </div>
+</section>
+
+<!-- ===== pull quote ===== -->
+<div class="pullwrap">
+  <div class="wrap">
+    <p class="pull">増やしたいのは、来場者の数ではない。<br>和歌山のものづくりを語ってくれる、<br><span class="em">「語りべ」</span>です。</p>
+  </div>
+</div>
+
+<!-- ===== 3. 語りべ ===== -->
+<section>
+  <div class="wrap">
+    <div class="kicker"><span class="diamond"></span>私たちが本当に増やしたいもの</div>
+    <h2 class="ttl">一人増えるたび、ものづくりは<br>もう一歩、遠くへ届く。</h2>
+    <p>増やしたいのは、来場者の数ではありません。協賛企業の数でもありません。私たちが本当に増やしたいのは——<strong>和歌山のものづくりを、誰かに語ってくれる人</strong>です。</p>
+    <p>「あの会社、知ってるよ」「あの工場、おもしろかった」「和歌山には、すごいものづくりがあるんだ」。そんなふうに、この土地の魅力を自分の言葉で伝えてくれる人。私たちはその人を<span class="mark">「和歌山の語りべ」</span>と呼んでいます。</p>
+    <p>語りべが一人増えるたびに、和歌山のものづくりは、もう一歩遠くまで届く。その積み重ねこそが、地域産業の未来をつくると信じています。</p>
+  </div>
+</section>
+
+<!-- ===== 4. 学生と先生（band） ===== -->
+<section class="band">
+  <div class="wrap">
+    <div class="kicker">語りべの中心に</div>
+    <h2 class="ttl center">学生と先生を。</h2>
+    <p class="big">知らないまま、出ていく。<br>その前に、出会ってほしい。</p>
+    <p>和歌山には、世界に通用する企業がいくつもあります。それなのに、その存在を知らないまま県外へ進学し、そのまま戻ってこない若者が少なくありません。<br>
+    「和歌山にも、こんな会社があったんだ」「地元で働く未来も、悪くないかも」——在学中にそう感じる瞬間があれば、若者と地域の関係は、きっと変わりはじめます。</p>
+    <p style="margin-top:18px;">そしてもう一人、欠かせない存在が<strong style="color:#fff;">先生</strong>です。進路を語り、背中を押すのは、いつも身近な先生方。先生自身が地域の企業を知れば、その魅力は何十人、何百人の生徒へと伝わっていきます。</p>
+  </div>
+</section>
+
+<!-- ===== 5. 1,000人 ===== -->
+<section class="bignum">
+  <div class="wrap">
+    <div class="kicker" style="color:#fff;">だから、掲げる旗はひとつ</div>
+    <div class="n">1,000<small>人</small></div>
+    <div class="cap">高校生・大学生 1,000人の来場。</div>
+    <p class="sub">ただの数字ではありません。1,000人の若者に、地元企業を知ってもらう。働く人と出会ってもらう。ものづくりの現場に、心を動かしてもらう。文化祭を、和歌山のものづくりと若者がはじめて出会う <strong style="color:#fff;">“未来の合同説明会”</strong> にします。</p>
+  </div>
+</section>
+
+<!-- ===== 6. 実現したいこと ===== -->
+<section>
+  <div class="wrap">
+    <div class="kicker"><span class="diamond"></span>このプロジェクトで実現したいこと</div>
+    <h2 class="ttl">出会いを、循環に変える。</h2>
+    <div class="aims">
+      <div class="aim"><span class="tag">来てもらう</span><h3>学生の来場を後押しする</h3><p>学校への案内、先生方のご招待、来場のきっかけづくり。「知る入口」そのものを届けます。</p></div>
+      <div class="aim"><span class="tag">たどれる</span><h3>ものづくり企業マップをつくる</h3><p>出展企業を地図でたどれるように。気になる作り手を、誰でも見つけて訪ねられる資産にします。</p></div>
+      <div class="aim"><span class="tag">つづく</span><h3>文化祭のあとも、現場へ</h3><p>後日バスツアー形式で工場見学・オープンファクトリーを実施。学生が現場を訪ね、先生が企業を知る。</p></div>
+      <div class="aim"><span class="tag">ひろがる</span><h3>出展企業の発信を強める</h3><p>魅力を、より遠くへ。その一つひとつが、新しい語りべを生んでいきます。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 7. 使い道 ===== -->
+<section style="background:var(--surface);">
+  <div class="wrap">
+    <div class="kicker"><span class="diamond"></span>ご支援の使いみち</div>
+    <h2 class="ttl">文化祭を「開く」ためでなく、<br>もっと遠くへ「届ける」ために。</h2>
+    <p>運営は協賛・出展でまかないます。いただくご支援は、<strong>予算では届かない「学生との出会い」</strong>に集中して使わせていただきます。集まるほど、声をかけられる学校が増え、招ける若者が増え、できることが一段ずつ広がります。</p>
+    <ul class="prog">
+      <li><span class="diamond d"></span><div>学生の来場を後押しする取り組み（呼びかけ・交通の補助など）</div></li>
+      <li><span class="diamond d"></span><div>学校・先生方への案内とご招待</div></li>
+      <li><span class="diamond d"></span><div>ものづくり企業マップの制作</div></li>
+      <li><span class="diamond d"></span><div>オープンファクトリー（工場見学）の企画・運営</div></li>
+      <li><span class="diamond d"></span><div>出展企業の魅力を広げる広報・発信／記録と、次の開催への準備</div></li>
+    </ul>
+    <h3 style="margin:26px 0 4px;">支援が増えるほど、できることが増えます</h3>
+    <div class="ladder">
+      <div class="step now"><div class="amt">第1段階</div>学生・子どもがものづくりを体験できるキット＆実演を充実</div>
+      <div class="step g2"><div class="amt">次の段階</div>学生×職人のコラボ作品づくり／職人の手仕事をのこすドキュメント記録</div>
+      <div class="step g3"><div class="amt">その先へ</div>学校への送迎バスでさらに学生を招待／会場のフォトスポット増設</div>
+    </div>
+    <p class="note">※ネクストゴールの金額ラインは検討中です。</p>
+  </div>
+</section>
+
+<!-- ===== リターン ===== -->
+<section id="ret">
+  <div class="wrap">
+    <div class="kicker"><span class="diamond"></span>応援のリターン</div>
+    <h2 class="ttl">あなたの応援が、<br>語りべを増やす力になります。</h2>
+    <div class="ret">
+      <div class="ret-h">一般枠</div>
+      <div class="row"><div class="price">1,000円<small>限定100</small></div><div class="b"><h4>応援サポーター</h4><p>見返りより「気持ち」で参加できる、いちばん身軽な応援。お礼メッセージ＋（希望者）お名前掲載。</p></div></div>
+      <div class="row"><div class="price">2,000円<small>限定50</small></div><div class="b"><h4>産地ゼミ招待券</h4><p>不定期開催の「産地ゼミ」へご招待。和歌山の産地と企業の魅力を、一歩深く知れる学びの場。</p></div></div>
+      <div class="row"><div class="price">3,000円<small>限定50</small></div><div class="b"><h4>ものづくり福袋A</h4><p>和歌山の企業の品を詰め合わせた福袋（定価4,000円相当）。開ける楽しみつき。</p></div></div>
+      <div class="row"><div class="price">5,000円<small>限定20</small></div><div class="b"><h4>ものづくり福袋B</h4><p>定価5,000円相当の福袋＋会場で使える500円チケット×2。</p></div></div>
+      <div class="row"><div class="price">10,000円<small>限定10</small></div><div class="b"><h4>ものづくり福袋C</h4><p>定価12,000円相当の福袋＋会場で使える500円チケット×4。</p></div></div>
+    </div>
+    <div class="ret corp" style="margin-top:18px;">
+      <div class="ret-h">企業協賛枠</div>
+      <div class="row"><div class="price">10,000円<small>限定10社</small></div><div class="b"><h4>クラファン協賛枠（バナー小）</h4><p>CFページに企業ロゴを掲載＋会場で使える500円チケット×3。</p></div></div>
+      <div class="row"><div class="price">30,000円<small>限定5社</small></div><div class="b"><h4>クラファン協賛枠（バナー大）</h4><p>CFページに企業ロゴを大きく掲載＋会場で使える500円チケット×10。</p></div></div>
+    </div>
+    <p class="note">※リターン内容は確認中のたたき台です。物理リターンの発送は2026年12月頃を予定／体験・チケット系は本祭当日に実施。</p>
+  </div>
+</section>
+
+<!-- ===== 最後に ===== -->
+<section class="closing">
+  <div class="wrap">
+    <div class="kicker" style="justify-content:center;"><span class="diamond"></span>最後に</div>
+    <h2 class="ttl center">和歌山の未来を、<br>一緒に語りませんか。</h2>
+    <p class="lead">私たちのゴールは、イベントを開くことではありません。和歌山の企業がもっと知られ、もっと選ばれ、新しい雇用が生まれ、若者がこの土地で未来を描けるようになること。その先にこそ、続いていくものづくりがあります。</p>
+    <p class="lead">学生も、先生も、地域の人も、県外で和歌山を想う人も。そしてこのページを読み、支援してくださるあなたも——もう、立派な<strong>「語りべ」の一人</strong>です。</p>
+    <p class="lead" style="margin-top:14px;">和歌山のものづくりの未来を、どうか一緒につくってください。</p>
+    <a href="#ret" class="cta">この挑戦を応援する</a>
+  </div>
+</section>
+
+<footer>
+  <div><strong style="color:#fff;">わかやまものづくり文化祭2026</strong></div>
+  <div>主催：和歌山オープンファクトリー推進委員会</div>
+  <div>2026年10月17日(土)・18日(日)｜和歌山城ホール</div>
+  <div style="margin-top:14px;color:var(--mute);font-size:12px;">CFページ本文 ブラッシュ版（語りべ）｜<span class="em">2026-05-29 社内確認用ドラフト</span>｜無断転載・SNS掲載はお控えください</div>
+</footer>
+
+</body>
+</html>
